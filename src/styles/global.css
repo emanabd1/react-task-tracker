@@ -1,0 +1,23 @@
+:root {
+  --bg: #ffffff;
+  --text: #333333;
+}
+
+body.dark {
+  --bg: #1a1a1a;
+  --text: #f0f0f0;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: sans-serif;
+  transition: all 0.3s ease;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+}
+
+.container { width: 90%; max-width: 500px; padding: 20px; }
+.completed { text-decoration: line-through; color: gray; }
+.task-item { display: flex; justify-content: space-between; padding: 10px; border-bottom: 1px solid #ccc; }
